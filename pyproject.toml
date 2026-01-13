@@ -1,0 +1,16 @@
+[project]
+name = "agentic-ai-assessment"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "dotenv>=0.9.9",
+    "jupyterlab>=4.5.1",
+    "langchain-community>=0.4.1",
+    "langchain-openai>=1.1.7",
+    "langgraph>=1.0.5",
+    "langsmith>=0.6.2",
+    "python-dotenv>=1.2.1",
+    "typing>=3.10.0.0",
+]
